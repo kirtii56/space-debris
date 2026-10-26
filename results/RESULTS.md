@@ -1,16 +1,16 @@
 # Results
 
-Latest run: **2026-10-19 09:14 UTC**, using live CelesTrak data. Refreshed automatically every week by GitHub Actions.
+Latest run: **2026-10-26 09:17 UTC**, using live CelesTrak data. Refreshed automatically every week by GitHub Actions.
 
 | Measure | Value |
 |---|---|
-| Objects tracked | 18,606 |
-| Debris fragments | 2,675 |
-| Payloads | 15,926 |
+| Objects tracked | 18,585 |
+| Debris fragments | 2,676 |
+| Payloads | 15,904 |
 | Rocket bodies | 5 |
 | Share in low Earth orbit | 96% |
-| ISS close approaches under 25 km (next 24 h) | 30 |
-| Closest ISS approach | 0.0 km |
+| ISS close approaches under 25 km (next 24 h) | 8 |
+| Closest ISS approach | 7.18 km |
 
 ![Objects per altitude band](results/altitude_density.png)
 
@@ -18,21 +18,21 @@ Latest run: **2026-10-19 09:14 UTC**, using live CelesTrak data. Refreshed autom
 
 | Breakup event | Fragments still tracked | Altitude range (km) | Avg inclination (°) |
 |---|---|---|---|
-| Fengyun-1C (2007 ASAT test) | 1978 | 299 – 3136 | 98.9 |
-| Cosmos 2251 (2009 collision) | 585 | 325 – 1606 | 74.0 |
-| Iridium 33 (2009 collision) | 108 | 469 – 1319 | 86.3 |
-| Cosmos 1408 (2021 ASAT test) | 3 | 241 – 431 | 82.6 |
+| Fengyun-1C (2007 ASAT test) | 1980 | 298 – 3140 | 98.9 |
+| Cosmos 2251 (2009 collision) | 584 | 344 – 1606 | 74.0 |
+| Iridium 33 (2009 collision) | 108 | 468 – 1318 | 86.3 |
+| Cosmos 1408 (2021 ASAT test) | 3 | 222 – 431 | 82.6 |
 
 **DBSCAN breakup clustering** (the model is never told which event a fragment came from)
 
 | Metric | Value |
 |---|---|
-| Fragments clustered | 2,674 |
+| Fragments clustered | 2,675 |
 | Clusters found / true events | 3 / 4 |
-| Adjusted Rand index (1 = perfect) | 0.96 |
-| Homogeneity | 0.97 |
-| Completeness | 0.89 |
-| Left as noise | 2% |
+| Adjusted Rand index (1 = perfect) | 0.97 |
+| Homogeneity | 0.98 |
+| Completeness | 0.91 |
+| Left as noise | 1% |
 
 ![DBSCAN clusters](results/debris_clusters.png)
 
@@ -41,18 +41,18 @@ Latest run: **2026-10-19 09:14 UTC**, using live CelesTrak data. Refreshed autom
 | True event | cluster 0 | cluster 1 | cluster 2 | noise |
 |---|---|---|---|---|
 | Cosmos 1408 (2021 ASAT test) | 0 | 0 | 0 | 3 |
-| Cosmos 2251 (2009 collision) | 0 | 578 | 0 | 7 |
-| Fengyun-1C (2007 ASAT test) | 1946 | 0 | 0 | 32 |
-| Iridium 33 (2009 collision) | 0 | 0 | 99 | 9 |
+| Cosmos 2251 (2009 collision) | 0 | 578 | 0 | 6 |
+| Fengyun-1C (2007 ASAT test) | 1954 | 0 | 0 | 26 |
+| Iridium 33 (2009 collision) | 0 | 0 | 104 | 4 |
 
 **Closest approaches to the ISS**
 
 | Closest approach | Object | Type | Miss (km) | Rel. speed (km/s) | Risk |
 |---|---|---|---|---|---|
-| 19 Oct 13:55 UTC | PROGRESS-MS 34 | PAYLOAD | 0.0 | 0.0 | HIGH |
-| 19 Oct 10:03 UTC | PROGRESS-MS 34 | PAYLOAD | 0.01 | 0.0 | HIGH |
-| 19 Oct 12:22 UTC | PROGRESS-MS 34 | PAYLOAD | 0.01 | 0.0 | HIGH |
-| 19 Oct 11:35 UTC | PROGRESS-MS 34 | PAYLOAD | 0.01 | 0.0 | HIGH |
-| 19 Oct 15:28 UTC | PROGRESS-MS 34 | PAYLOAD | 0.02 | 0.0 | HIGH |
+| 26 Oct 09:26 UTC | STARLINK-1316 | PAYLOAD | 7.18 | 9.87 | LOW |
+| 27 Oct 07:50 UTC | AEROCUBE 16A | PAYLOAD | 8.22 | 0.53 | LOW |
+| 26 Oct 19:38 UTC | STARLINK-1470 | PAYLOAD | 8.23 | 11.9 | LOW |
+| 27 Oct 08:36 UTC | AEROCUBE 16A | PAYLOAD | 8.71 | 0.53 | LOW |
+| 26 Oct 20:25 UTC | STARLINK-1470 | PAYLOAD | 13.61 | 11.9 | LOW |
 
 Full list: [results/iss_close_approaches.csv](results/iss_close_approaches.csv)
