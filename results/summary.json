@@ -1,26 +1,26 @@
 {
-  "data_downloaded_utc": "2026-10-26 09:17",
-  "objects_tracked": 18585,
+  "data_downloaded_utc": "2026-10-30 15:33",
+  "objects_tracked": 18577,
   "by_type": {
-    "PAYLOAD": 15904,
-    "DEBRIS": 2676,
+    "PAYLOAD": 15898,
+    "DEBRIS": 2674,
     "ROCKET BODY": 5
   },
   "leo_share": 0.957,
   "screening_threshold_km": 25.0,
-  "close_approaches": 8,
-  "closest_miss_km": 7.18,
+  "close_approaches": 14,
+  "closest_miss_km": 9.12,
   "clustering": {
-    "eps": 0.5,
+    "eps": 0.5028,
     "min_samples": 10,
-    "fragments": 2675,
+    "fragments": 2673,
     "clusters_found": 3,
     "true_events": 4,
-    "noise_fraction": 0.0146,
-    "homogeneity": 0.9792,
-    "completeness": 0.9056,
-    "adjusted_rand_index": 0.9682,
-    "silhouette": 0.3083,
-    "run_at": "2026-10-26T09:17:28"
+    "noise_fraction": 0.015,
+    "homogeneity": 0.9789,
+    "completeness": 0.9035,
+    "adjusted_rand_index": 0.967,
+    "silhouette": 0.3089,
+    "run_at": "2026-10-30T15:33:07"
   }
 }
