@@ -24,7 +24,7 @@ def make_tle(norad_id: int, epoch: datetime, inclination_deg: float, raan_deg: f
     return export_tle(sat)
 
 
-# (group, base inclination, base mean motion, launch designator) — values close to the real events
+# (group, base inclination, base mean motion, launch designator): values close to the real events
 EVENTS = [
     ("fengyun-1c-debris", 98.8, 14.25, "99025"),
     ("cosmos-2251-debris", 74.0, 14.45, "93036"),

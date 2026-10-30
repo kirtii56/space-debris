@@ -24,7 +24,7 @@ def time_grid(start: datetime, offsets_s: np.ndarray) -> tuple[np.ndarray, np.nd
 def propagate_many(line1s, line2s, jd: np.ndarray, fr: np.ndarray):
     """Positions/velocities in the TEME frame for N objects at T times.
 
-    Returns r (N, T, 3) km, v (N, T, 3) km/s and ok (N, T) — False where SGP4 failed
+    Returns r (N, T, 3) km, v (N, T, 3) km/s and ok (N, T), False where SGP4 failed
     (for example a decayed orbit). Failed positions are set to NaN.
     """
     sats = SatrecArray([make_satrec(a, b) for a, b in zip(line1s, line2s)])
