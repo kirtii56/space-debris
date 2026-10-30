@@ -105,7 +105,7 @@ See [findings/](findings/README.md).
 | Data processing | pandas, NumPy |
 | Orbital mechanics | sgp4 |
 | Machine learning | scikit-learn (DBSCAN, StandardScaler, NearestNeighbors, clustering metrics) |
-| Database | SQL — portable schema and analytics views, SQLite locally, PostgreSQL in Docker |
+| Database | SQL: portable schema and analytics views, SQLite locally, PostgreSQL in Docker |
 | API | FastAPI |
 | Visualisation | Streamlit, Plotly |
 | Packaging and CI | Docker, docker compose, GitHub Actions, pytest |
