@@ -121,10 +121,11 @@ only about 30–42% of the day.
 
 ## 9. Why naive screening raises false alarms
 
-The ISS screen in [results/](../results/RESULTS.md) found 30 approaches under 25 km on 19 Oct.
-**23 of them were Progress MS-34, a cargo ship docked to the ISS**, flagged as a
-"0 km, high risk" event. Only 7 were real passes (19–25 km). A useful screen has to
-know which objects are attached to each other.
+A screen that flags every object within 25 km also flags objects that are physically attached
+to each other, such as a docked cargo ship and the station it is docked to. Those are not
+collision risks, but a screen with no list of linked objects reports them as close approaches.
+The ISS screen in [results/](../results/RESULTS.md) does not exclude them, so its list should be
+read with that in mind.
 
 ## Limits
 
